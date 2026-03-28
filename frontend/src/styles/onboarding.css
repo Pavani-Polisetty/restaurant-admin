@@ -1,0 +1,113 @@
+.onboard-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 0 16px 0;
+}
+
+.page-title {
+  margin-bottom: 20px;
+}
+
+.form-card {
+  margin-bottom: 30px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.onboard-wrapper textarea{
+  min-height: 70px;
+  resize: vertical;
+}
+
+.form-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.table-card {
+  overflow-x: visible;
+}
+
+.restaurant-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.restaurant-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-sm);
+}
+
+.restaurant-card-main {
+  display: flex;
+  gap: 12px;
+}
+
+.restaurant-card-image {
+  width: 90px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.restaurant-card-info {
+  flex: 1;
+  font-size: 14px;
+}
+
+.restaurant-card-name {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.restaurant-card-owner,
+.restaurant-card-phone,
+.restaurant-card-meta {
+  margin: 2px 0;
+}
+
+.restaurant-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.restaurant-card-actions .btn {
+  flex: 1 1 auto;
+}
+
+@media (max-width: 1024px){
+  .form-grid{ grid-template-columns: repeat(2, 1fr); }
+  .restaurant-cards{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px){
+  .form-grid{ grid-template-columns: 1fr; }
+  .form-buttons{ flex-direction: column; }
+  .form-buttons .btn{ width: 100%; }
+
+  .restaurant-card-main{
+    align-items: flex-start;
+  }
+
+  .restaurant-cards{
+    grid-template-columns: 1fr;
+  }
+}

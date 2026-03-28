@@ -1,0 +1,67 @@
+.menu-container{
+  padding:0;
+}
+
+.menu-item-image{
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu-item-placeholder{
+  color: #999;
+  font-size: 14px;
+}
+
+.menu-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.row-actions{
+  display:flex;
+  gap: 8px;
+  align-items:center;
+}
+
+.btn-sm{
+padding: 8px 10px;
+border-radius: 10px;
+font-size: 13px;
+}
+
+.addon-row{
+display:grid;
+grid-template-columns: 1fr 160px 44px;
+gap: 10px;
+align-items:center;
+margin: 10px 0;
+}
+
+.popup-actions{
+margin-top: 14px;
+display:flex;
+justify-content:flex-end;
+gap: 10px;
+}
+
+@media (max-width: 560px){
+  .addon-row{ grid-template-columns: 1fr; }
+  .popup-actions{ justify-content: stretch; }
+  .popup-actions .btn{ flex: 1; }
+
+  .row-actions{
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .row-actions .btn{
+    width: 100%;
+    justify-content: center;
+  }
+}
