@@ -72,10 +72,14 @@ function Sidebar() {
 
       <div className={`sidebar ${isMobileOpen ? "sidebar-open" : ""}`}>
         <div className="sidebar-brand">
-          <div className="sidebar-logo">R</div>
+          <div className="sidebar-logo">
+            <img
+              src={`${process.env.PUBLIC_URL}/sidebar-logo.png`}
+              alt=""
+            />
+          </div>
           <div>
-            <div className="sidebar-title">FoodieHub</div>
-            <div className="sidebar-subtitle">Admin Console</div>
+            <div className="sidebar-title">Restaurant Admin</div>
           </div>
         </div>
 
